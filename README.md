@@ -2,7 +2,7 @@
 
 # Agent Skills
 
-This repository contains two portable Agent Skills. [Better Research](better-research/SKILL.md) guides source discovery, claim verification, and citation. [Better Subagent Use](better-subagent-use/SKILL.md) guides delegation decisions and review of agent results using the capabilities available in the host.
+This repository contains three portable Agent Skills. [Better Research](better-research/SKILL.md) guides source discovery, claim verification, and citation. [Better Subagent Use](better-subagent-use/SKILL.md) guides delegation decisions and review of agent results using the capabilities available in the host.
 
 ## Better Subagent Use
 
@@ -170,3 +170,9 @@ The skill passes the Skill Creator quick validator. A read-only content and port
 ### Limits
 
 The skill does not itself browse the web, grant database access, guarantee exhaustive searching, or replace expert judgment. Its results depend on the host's retrieval tools and the accessible source material. Publication labels and domain reputation alone do not establish correctness.
+
+## `harden-vps`
+
+[`harden-vps/SKILL.md`](harden-vps/SKILL.md) audits and hardens a VPS from a Markdown briefing that contains the connection steps. It inventories the operating system, kernel, packages, services, containers and hosted web stack, establishes whether CVEs from the last 12 months — TLS/HTTPS, OpenSSH, web servers, runtimes, databases — are actually patched, reviews authentication, exposure and TLS configuration, reports findings by severity with evidence, then applies approved fixes with backups, syntax checks and rollback steps.
+
+It never exploits a finding, never scans beyond the authorized host, and does not change authentication, firewall or reboot state without explicit approval. It uses `better-research` and `better-subagent-use` when the host provides them, and never installs them.
