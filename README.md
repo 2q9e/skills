@@ -2,7 +2,7 @@
 
 # Agent Skills
 
-This repository contains three portable Agent Skills. [Better Research](better-research/SKILL.md) guides source discovery, claim verification, and citation. [Better Subagent Use](better-subagent-use/SKILL.md) guides delegation decisions and review of agent results using the capabilities available in the host.
+This repository contains three portable Agent Skills. [Better Research](better-research/SKILL.md) guides source discovery, claim verification, and citation. [Better Subagent Use](better-subagent-use/SKILL.md) guides delegation decisions and review of agent results using the capabilities available in the host. [Harden VPS](harden-vps/SKILL.md) audits a server's operating system, services and patch level against recent advisories, reports what it finds, and applies approved fixes.
 
 ## Better Subagent Use
 
