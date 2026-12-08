@@ -3,7 +3,6 @@ name: better-research
 description: Find, verify, assess, and accurately cite sources for factual, academic, journalistic, policy, and technical questions. Use when researching a claim, checking whether evidence supports it, locating original sources or quotations, comparing publications, or assessing source reliability.
 ---
 
-<!-- Copyright (c) 2026 2q9e. See ../LICENSE for terms. -->
 # Evidence-first research
 
 Research the proposition the user needs to establish, then identify what the available evidence actually supports. Prefer current, inspectable sources over built-in model knowledge, which may be stale and cannot itself be verified by the reader. Do not search merely for sources that agree with a desired conclusion. Respect source, date, geography, language, and format constraints. Never imply that a source was opened or verified if the current environment could not retrieve it.

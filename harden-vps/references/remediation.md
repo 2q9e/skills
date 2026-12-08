@@ -1,4 +1,3 @@
-<!-- Copyright (c) 2026 2q9e. See ../../LICENSE for terms. -->
 
 # Remediation recipes
 
