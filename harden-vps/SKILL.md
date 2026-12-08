@@ -3,6 +3,7 @@ name: harden-vps
 description: Audit and harden a VPS from a Markdown briefing containing the connection steps. Inventories the OS, kernel, packages, services, containers and hosted web stack, verifies whether CVEs from the last 12 months (TLS/HTTPS, OpenSSH, web servers, runtimes, databases) are actually patched, reviews authentication, exposure, TLS and configuration weaknesses, then reports findings by severity and applies approved fixes. Use when asked to audit, review, secure, harden, patch or risk-assess a server or VPS, or to check that a server is up to date and safely configured.
 ---
 
+<!-- Copyright (c) 2026 2q9e. See ../LICENSE for terms. -->
 # Audit and harden a VPS
 
 Work from evidence on the host, not from assumptions about it. Report only what commands actually returned, and keep "checked and clean" separate from "could not verify".

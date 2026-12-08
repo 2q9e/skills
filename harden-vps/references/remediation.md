@@ -1,3 +1,5 @@
+<!-- Copyright (c) 2026 2q9e. See ../../LICENSE for terms. -->
+
 # Remediation recipes
 
 Apply in ascending order of risk. No-downtime configuration fixes first, then package updates, then service restarts, then kernel and reboot.

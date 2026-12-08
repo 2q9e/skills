@@ -1,3 +1,5 @@
+<!-- Copyright (c) 2026 2q9e. See ../../LICENSE for terms. -->
+
 # Inventory command cookbook
 
 Every command here is read-only. Run as the unprivileged user first; add elevated privileges only where noted and only when the briefing authorizes them. Distros differ: adapt the command and record what you actually ran.
