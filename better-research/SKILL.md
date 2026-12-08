@@ -2,8 +2,8 @@
 name: better-research
 description: Find, verify, assess, and accurately cite sources for factual, academic, journalistic, policy, and technical questions. Use when researching a claim, checking whether evidence supports it, locating original sources or quotations, comparing publications, or assessing source reliability.
 ---
-<!-- Copyright (c) 2026 2q9e. See ../LICENSE for terms. -->
 
+<!-- Copyright (c) 2026 2q9e. See ../LICENSE for terms. -->
 # Evidence-first research
 
 Research the proposition the user needs to establish, then identify what the available evidence actually supports. Prefer current, inspectable sources over built-in model knowledge, which may be stale and cannot itself be verified by the reader. Do not search merely for sources that agree with a desired conclusion. Respect source, date, geography, language, and format constraints. Never imply that a source was opened or verified if the current environment could not retrieve it.
@@ -116,6 +116,12 @@ Adapt the answer to the ask:
 
 If the proposed claim is unsupported, overstated, or contradicted, say which part fails, state the narrowest defensible conclusion, and locate evidence for it where possible. Include meaningful contrary evidence. Truthfulness takes priority over confirmation.
 
-## 6. Portability
+## 6. Agent coordination
+
+When this standalone `better-research` skill is active, use the external `better-subagent-use` skill as the sole authority for agent orchestration when delegation can materially help. This research skill owns the research question, evidence policy, source assessment, citations, and synthesis; external `better-subagent-use` owns runtime discovery, whether to delegate, worker contracts, scheduling, permissions, isolation, recovery, and integration.
+
+Do not invoke or load the plugin-scoped `deep-research-orchestration` skill. That copy is reserved for investigations initiated through the Deep Research Engine plugin. Keep the two routes independent even when both are installed. If external `better-subagent-use` is unavailable, work sequentially with available research tools; do not load orchestration instructions from the plugin.
+
+## 7. Portability
 
 This skill requires no particular plugin, MCP server, search engine, database, or citation format. Use equivalent capabilities exposed by the host and do not claim platform features the environment does not provide. The Agent Skills `SKILL.md` convention is shared by a growing set of tools, but skill discovery paths, invocation, automatic loading, and available research tools vary. Follow the client’s current documentation for installation and invocation; do not promise that one directory or installation method works in every assistant. If only user-provided sources are accessible, label the scope accordingly.
